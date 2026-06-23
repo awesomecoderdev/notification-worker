@@ -1,0 +1,9 @@
+.env
+*.json
+*.sum
+*.md
+.DS_Store
+webhook
+vendor
+tmp
+worker
